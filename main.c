@@ -47,6 +47,8 @@
 #ifdef __linux
 #include <errno.h>
 #include <stdlib.h>
+#include <ctype.h>
+#include <unistd.h>
 #endif /* __linux */
 
 /*
